@@ -26,6 +26,13 @@
 
 ## Change history
 
+### 2026-11-02 — Monthly SEO review
+
+- No change - insufficient evidence. Final GSC October 3–30 vs September 5–October 2: 17 vs 47 query-visible impressions, zero clicks. On private-label-rice.html, private label rice manufacturer had no current reported row; previously UK desktop 3 impressions at position 82, US desktop 1 at 87, UAE desktop 1 at 85. Private label rice / India desktop now has 1 impression at 89. US, UK and UAE have no current visible rows; previous desktop impressions 4, 12 and 8 respectively, plus 1 UAE mobile. Non-India desktop 3 vs 25 and mobile 1 vs 4; India desktop 4 vs 2 and mobile 9 vs 16. No tablet rows. No prior monthly edit to revert; proof-page repair has no measurable query sample. No page/query reached 100 impressions. Qualified leads unavailable. Reviewed deployed SHA 1cb2b7094e2084baac87cd24cabbbbc4169ae13c.
+- Ubersuggest: Stored top-100 buckets: US 1/10, UK 3/10, UAE 2/10; India untracked. Project remains inactive; no fresh ranking or audit verified. Continue collecting first-party evidence.
+- Reporting only: one monthly log row; detailed evidence and release status in ignored reports/seo-improver/2026-11-02/. No page or discovery payload changed. Generator, SEO audit, unit tests and diff check passed. Prepared for separate publication; workflow, live and submission results are recorded in the dated release-verification.md.
+
+
 ### 2026-10-05 — Monthly SEO review retained existing pages
 
 - Decision: `No change - insufficient evidence`. GSC final September 5–October 2 versus August 8–September 4: 47/37 query-visible impressions, zero clicks. Exact private label rice manufacturer / private-label-rice.html / UK DESKTOP: 3/3 impressions, zero clicks, position 82/82; US DESKTOP 1/1 impressions, position 87/90; UAE DESKTOP 1/no prior row, position 85. US desktop 4/7, UK desktop 12/10, UAE desktop 8/6 and mobile 1/no prior row. Non-India desktop 25/27 and mobile 4/3; India desktop 2/4 and mobile 16/3. No tablet rows.
