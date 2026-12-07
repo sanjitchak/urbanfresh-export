@@ -18,13 +18,19 @@
 
 ## Open items
 
-- Ubersuggest project is inactive (`user_inactivity`); October 5 API reads
-  returned stale September rankings. Account-owner review is needed to restore
-  fresh tracking; stored estimates cannot support an October content change.
+- Ubersuggest API verified the project active on December 7 with November 30
+  readings. Some keywords remain unstable; do not infer confirmed non-ranking.
+  The next scheduled December 7 refresh is not yet reflected.
 - Performance evidence remains sparse. Wait for a full comparable 28-day
   period before making intent-led content changes beyond this technical repair.
 
 ## Change history
+
+### 2026-12-07 — Monthly SEO evidence review
+
+- Final GSC November 7–December 4 versus October 10–November 6: 35/16 query-visible impressions, zero clicks. US and UK have no reported rows in either period. UAE desktop 2/no prior row, mobile 1/no prior row. Non-India desktop 2/2, mobile 11/1; India desktop 9/6, mobile 13/7; no tablet rows. packing-container-logistics.html / rice container loading / UAE DESKTOP: 2 impressions at position 17.5, no prior row. export-documents.html / documents required for rice export from india / India MOBILE: 2/2 impressions, position 99/100.5. Private-label rice manufacturer and proof page have no reported query rows; private label rice / India DESKTOP previously had 1 impression at 89, absent now. No prior monthly content edit to revert. Both full 28-day windows available, but no page/query meets 100 impressions. Qualified leads unavailable. Reviewed deployment e6fe5e9b30af2dd45b560b7d62e2cfe44a5b7a11. No change - insufficient evidence. Next review 2027-01-04.
+- Ubersuggest exact project verified active; November 30 rank readings and stored audit available. See ignored dated external-research.md for market-specific positions and unstable rows.
+- Reporting only: one monthly-log row and this changelog. No content or discovery payload changed. Generator, local audit (30 domestic / 12 export pages), tests (52 domestic / 58 export), and diff check passed. Prepared for separate publication. Final commit, workflow, live verification and discovery results are recorded in ignored dated release-verification.md.
 
 ### 2026-11-02 — Monthly SEO review
 
